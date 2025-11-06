@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@layer components {
+  .shadow-glow {
+    box-shadow: 0 0 20px rgba(198, 169, 99, 0.3);
+  }
+}
